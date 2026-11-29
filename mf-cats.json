@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-29T04:17:00.405Z",
+  "generatedAt": "2026-11-29T10:23:01.571Z",
   "count": 55,
   "plugins": [
     {
       "name": "QQ音乐",
-      "version": "1.9.27",
+      "version": "1.9.28",
       "file": "qq-source.plugin.js",
       "category": "common",
       "topQuality": "master"
@@ -18,10 +18,10 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "1.9.25",
+      "version": "1.9.27",
       "file": "kugou-source.plugin.js",
       "category": "common",
-      "topQuality": "master"
+      "topQuality": "flac24bit"
     },
     {
       "name": "咪咕音乐",

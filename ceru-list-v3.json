@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:08:09.018Z",
+  "generatedAt": "2026-11-29T07:57:40.237Z",
   "manifestVersion": 3,
   "count": 55,
   "plugins": [
@@ -203,7 +203,7 @@
       "description": "B站 原生澜音 provider",
       "author": "hebijunge",
       "id": "ceru.bilibili",
-      "category": "music",
+      "category": "common",
       "qualities": [
         "64k",
         "96k",
@@ -211,7 +211,7 @@
         "hires",
         "dolby"
       ],
-      "topQuality": "192k",
+      "topQuality": "dolby",
       "manifestVersion": 3,
       "homeSections": []
     },
@@ -689,18 +689,19 @@
     },
     {
       "name": "酷狗音乐",
-      "version": "2.1.0",
+      "version": "2.1.2",
       "file": "v3/kugou.ceru.js",
-      "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；320k/无损走酷狗 Cookie 或酷我换源兜底）",
+      "description": "酷狗音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单；四档兜底与 24bit 守卫）",
       "author": "hebijunge",
       "id": "ceru.kugou",
       "category": "common",
       "qualities": [
         "128k",
         "320k",
-        "flac"
+        "flac",
+        "flac24bit"
       ],
-      "topQuality": "flac",
+      "topQuality": "flac24bit",
       "manifestVersion": 3,
       "homeSections": [
         {
@@ -943,7 +944,7 @@
     },
     {
       "name": "QQ音乐",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "file": "v3/qq.ceru.js",
       "description": "QQ音乐音源（搜索 / 取链 / 歌词 / 榜单 / 歌单）",
       "author": "hebijunge",

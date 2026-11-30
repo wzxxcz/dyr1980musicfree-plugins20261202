@@ -1,0 +1,40 @@
+{
+    "desc": "常用平台 · QQ音乐 / 酷我 / 酷狗 / 咪咕 / 网易云 / 汽水 / B站",
+    "plugins": [
+        {
+            "name": "QQ音乐",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qq-source.plugin.js",
+            "version": "1.9.28"
+        },
+        {
+            "name": "酷我音乐",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kuwo-source.plugin.js",
+            "version": "1.9.24"
+        },
+        {
+            "name": "酷狗音乐",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/kugou-source.plugin.js",
+            "version": "1.9.27"
+        },
+        {
+            "name": "咪咕音乐",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/migu-source.plugin.js",
+            "version": "1.9.20"
+        },
+        {
+            "name": "网易云音乐",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/netease-source.plugin.js",
+            "version": "1.9.30"
+        },
+        {
+            "name": "汽水音乐",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/qishui-source.plugin.js",
+            "version": "1.9.25"
+        },
+        {
+            "name": "B站",
+            "url": "https://hebijunge.github.io/musicfree-plugins/plugins/bilibili-source.plugin.js",
+            "version": "1.1.4"
+        }
+    ]
+}

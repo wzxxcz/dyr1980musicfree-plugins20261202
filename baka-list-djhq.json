@@ -4,14 +4,22 @@
       "id": "org.hebijunge.x82dj",
       "name": "82DJ舞曲网",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.4",
+=======
+      "version": "1.0.3",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/82dj.js"
     },
     {
       "id": "org.hebijunge.bibdj",
       "name": "宝贝DJ",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.3",
+=======
+      "version": "1.0.2",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bibdj.js"
     },
     {

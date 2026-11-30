@@ -4,42 +4,66 @@
       "id": "org.hebijunge.x172mix",
       "name": "172Mix",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.3",
+=======
+      "version": "1.0.2",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/172mix.js"
     },
     {
       "id": "org.hebijunge.x36dj",
       "name": "36DJ",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.2",
+=======
+      "version": "1.0.1",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/36dj.js"
     },
     {
       "id": "org.hebijunge.x54dj",
       "name": "我是DJ",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.2",
+=======
+      "version": "1.0.1",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/54dj.js"
     },
     {
       "id": "org.hebijunge.x73dj",
       "name": "73DJ",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.2",
+=======
+      "version": "1.0.1",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/73dj.js"
     },
     {
       "id": "org.hebijunge.bobidj",
       "name": "波比DJ",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.3",
+=======
+      "version": "1.0.2",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/bobidj.js"
     },
     {
       "id": "org.hebijunge.dianyinge",
       "name": "电音阁",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.3",
+=======
+      "version": "1.0.2",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/dianyinge.js"
     },
     {

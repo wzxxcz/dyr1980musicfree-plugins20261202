@@ -5,6 +5,10 @@ node_modules/
 package.json
 package-lock.json
 
+<<<<<<< HEAD
 # 本地文档不随公开仓库发布
+=======
+# 接口/逆向文档只在本地留存（全盘汇总 449 份），不随公开仓库发布
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
 # 需要提交某份时显式 git add -f docs/<文件>
 docs/

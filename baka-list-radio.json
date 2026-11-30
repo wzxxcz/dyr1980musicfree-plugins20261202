@@ -46,7 +46,11 @@
       "id": "org.hebijunge.neteaseradio",
       "name": "网易电台",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.2",
+=======
+      "version": "1.0.1",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/neteaseradio.js"
     },
     {
@@ -67,7 +71,11 @@
       "id": "org.hebijunge.ximalaya",
       "name": "喜马拉雅",
       "author": "hebijunge",
+<<<<<<< HEAD
       "version": "1.0.3",
+=======
+      "version": "1.0.1",
+>>>>>>> e47894edb5cee48da457f551d8fc586b9d1edfe0
       "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/baka-plugins/ximalaya.js"
     }
   ]
